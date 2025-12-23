@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+torch
+torchvision
+open_clip_torch
+pillow
