@@ -184,33 +184,5 @@ PyTorch/
 └── README.md           # Documentation
 ```
 
-## 🔧 Troubleshooting
-
-### Lỗi CUDA out of memory
-
-- Giảm batch size hoặc sử dụng CPU:
-
-```python
-device = "cpu"
-```
-
-### Index bị reset sau khi restart
-
-- File `products.index` sẽ tự động được lưu và load lại khi khởi động
-
-### Không tìm thấy kết quả
-
-- Giảm `SCORE_THRESHOLD` (ví dụ: 0.6-0.7)
-- Tăng `top_k` parameter
-
-## 📝 License
-
-MIT License
-
-## 👥 Author
-
-WebSales Team
-
-## 🤝 Contributing
-
-Contributions, issues và feature requests đều được hoan nghênh!
+uvicorn main:app --workers 1
+python import_from_csv.py
